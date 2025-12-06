@@ -1,0 +1,8 @@
+﻿  compiler.cpp
+C:\Users\Денис\source\repos\tp-3\tp-3\compiler.cpp(22,20): warning C4018: <: несоответствие типов со знаком и без знака
+C:\Users\Денис\source\repos\tp-3\tp-3\compiler.cpp(24,21): warning C4018: <: несоответствие типов со знаком и без знака
+C:\Users\Денис\source\repos\tp-3\tp-3\compiler.cpp(38,20): warning C4018: <: несоответствие типов со знаком и без знака
+C:\Users\Денис\source\repos\tp-3\tp-3\compiler.cpp(162,20): warning C4018: <: несоответствие типов со знаком и без знака
+C:\Users\Денис\source\repos\tp-3\tp-3\compiler.cpp(194,20): warning C4018: <: несоответствие типов со знаком и без знака
+C:\Users\Денис\source\repos\tp-3\tp-3\compiler.cpp(232,20): warning C4018: <: несоответствие типов со знаком и без знака
+  tp-3.vcxproj -> C:\Users\Денис\source\repos\tp-3\Debug\tp-3.exe
